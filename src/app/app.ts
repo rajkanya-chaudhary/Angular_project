@@ -8,5 +8,12 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('my-app');
+//  protected readonly title = signal('my-app');
+  title = 'My-app';
+   constructor(){
+  //   setTimeout(() => {
+  //     this.title = "changed title";
+  //   }, 2000);
+  // code for demo 
+  }
 }
